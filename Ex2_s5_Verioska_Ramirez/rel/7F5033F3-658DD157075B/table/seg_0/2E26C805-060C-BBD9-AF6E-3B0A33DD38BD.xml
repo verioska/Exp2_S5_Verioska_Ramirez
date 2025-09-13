@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2E26C805-060C-BBD9-AF6E-3B0A33DD38BD" name="RESULTADO">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>BE1A182F-5746-FC8D-AABE-1C196C40EEF7</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<ordsAlias>resultado_examen</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SOLICITUD_DETALLE_ID" id="98B50C33-3CD6-7AA0-A450-7896757953DF">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="954AC00C-9F2A-4CDC-CAA7-53E9D8049F1A" referredColumn="BBC5943B-31C0-9F0A-5518-C7A24DB91FD7"/>
+</associations>
+</Column>
+<Column name="id_resultado" id="15DB8ABE-B53D-C7DD-FBF0-6B5A01417B47">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>C3016AF2-A0D8-7DC9-8CA3-7DF938B2ECF8</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="descripcion" id="370325F0-ECB3-871D-5C36-C938136C0A6E">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>33BD26FC-F3AC-D46E-8009-88276CEACF2C</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="5882CD64-57AF-17D9-1137-D63B13F39C97" name="RESULTADO_EXAMEN_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>6A3E3632-327C-DD08-9207-F96E8484BF45</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="15DB8ABE-B53D-C7DD-FBF0-6B5A01417B47"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="ED717417-958C-1488-8C53-AAC4289BD3DE" name="RESULTADO_EXAMEN__IDX">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>DE81EA10-D398-E9A4-4C82-D4354AD345AC</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="98B50C33-3CD6-7AA0-A450-7896757953DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BBC786E0-9D27-D097-19EE-175631D38B3C" name="RESULTADO_DETALLE_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>DE81EA10-D398-E9A4-4C82-D4354AD345AC</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="98B50C33-3CD6-7AA0-A450-7896757953DF"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

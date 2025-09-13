@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="89D5D4B6-9F1B-7C0B-6405-122712E1F27A" name="DERIVACION">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>77ACF565-4F0B-1AB3-0641-2685D857BD4D</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ATENCION_ATENCION_ID" id="A310833F-DBFD-9539-9F6B-BE3E399EF98C">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="036C517D-2AA7-1DEF-DAFD-60785821480B" referredColumn="9AA734BB-935A-CA69-15B8-103264E44BC2"/>
+</associations>
+</Column>
+<Column name="MEDICO_MEDICO_ID" id="C898C75F-7B12-9B87-1B7B-3554FD38BCC3">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C620084E-E75A-2A73-A63B-B6E8B8990C86" referredColumn="3DEBA45B-76BE-C28E-0B12-EB829C16C432"/>
+</associations>
+</Column>
+<Column name="id_derivacion" id="E0736B66-21C2-A3C0-B2A9-E603DB882FF2">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>7BC07FFE-9467-241D-1DE2-E75CDB77B7FA</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_derivacion" id="C4619CDF-A5CC-57A5-FE38-9A414F55E777">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>EDD7E14E-EA12-C8B7-F5C3-7ADC813BFF2C</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>2167E5DF-2256-5A02-1D83-1CE9D4001C97</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="motivo" id="76816E40-745C-9B09-1D9B-3993015F35FF">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>DF109C96-556A-DB23-564D-CE04F780D605</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESPECIALIDAD_id" id="8952C319-A247-BD0E-58B4-8D9CB4EB36C5">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:34:12 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="80F4DBE5-ED6E-3ADE-C872-231CC5D6B178" referredColumn="A76B43EA-08D9-E478-2351-B3E72F640267"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="33E7FF8B-4A66-52F9-D07B-4F4275C390FB" name="DERIVACION_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>7F7D1DFC-BCD2-D8B0-113C-17A8CC09DE90</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E0736B66-21C2-A3C0-B2A9-E603DB882FF2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="03A34DA9-B8A6-9B15-F908-5726C2145380" name="DERIVACION_ATENCION_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>EB857160-CA64-E5F5-3317-4152F0840C2A</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A310833F-DBFD-9539-9F6B-BE3E399EF98C"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2F6AF0FB-64B0-FCB6-3BFD-137C12570F22" name="DERIVACION_MEDICO_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>16DD2A9B-3D93-C741-CCC0-CA5D1E0F6F39</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="C898C75F-7B12-9B87-1B7B-3554FD38BCC3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="1238F445-1CAA-915A-35D2-8D302E6C9A99" name="DERIVACION_ESPECIALIDAD_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>59CDD959-FCD5-C096-241A-A4F5D9C59D72</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="8952C319-A247-BD0E-58B4-8D9CB4EB36C5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

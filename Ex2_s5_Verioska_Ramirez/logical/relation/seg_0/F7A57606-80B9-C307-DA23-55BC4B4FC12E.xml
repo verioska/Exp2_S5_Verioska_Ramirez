@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="MEDICO PREVISION FK" directorySegmentName="seg_0" id="F7A57606-80B9-C307-DA23-55BC4B4FC12E">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-12 23:58:59 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E5716BAB-1223-7B54-537F-8CCDF0493D2D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>49B3F0AD-47BB-8954-A582-71A184184D85</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,72 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="77ACF565-4F0B-1AB3-0641-2685D857BD4D" name="DERIVACION">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-10 20:09:14 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id derivacion" id="7BC07FFE-9467-241D-1DE2-E75CDB77B7FA">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:22:15 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha derivacion" id="EDD7E14E-EA12-C8B7-F5C3-7ADC813BFF2C">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:22:25 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>2167E5DF-2256-5A02-1D83-1CE9D4001C97</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="motivo" id="DF109C96-556A-DB23-564D-CE04F780D605">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:22:43 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="7F7D1DFC-BCD2-D8B0-113C-17A8CC09DE90" name="DERIVACION PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:22:24 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>7BC07FFE-9467-241D-1DE2-E75CDB77B7FA</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

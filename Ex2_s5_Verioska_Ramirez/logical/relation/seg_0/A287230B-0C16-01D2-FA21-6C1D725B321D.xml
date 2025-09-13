@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DETALLE SOLICITUD FK" directorySegmentName="seg_0" id="A287230B-0C16-01D2-FA21-6C1D725B321D">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:03:30 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>42B034EB-D477-96EC-E66F-CA363A5FBAEE</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>56BDB1F8-9E7E-52FB-7827-9B2E572F4272</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

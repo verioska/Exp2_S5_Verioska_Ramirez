@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="E5716BAB-1223-7B54-537F-8CCDF0493D2D" name="PREVISION">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-10 20:05:16 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id prevision" id="374ADF43-DF67-3688-EAB8-CE2BDCCE4A1D">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:10:35 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="642B728E-2AEB-E9B8-71C3-D9711F647BE2">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:10:44 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="2030BF47-89A6-D07C-B620-29B8FF7C1E8B" name="PREVISION_id_prevision_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:10:42 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="false"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>374ADF43-DF67-3688-EAB8-CE2BDCCE4A1D</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

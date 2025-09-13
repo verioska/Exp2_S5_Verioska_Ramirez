@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="MEDICO AFP FK" directorySegmentName="seg_0" id="2261502C-408E-C5E4-B495-A5B0CDB84BF6">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-12 23:59:04 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>8C4E6D21-4D01-41A5-3387-8DC88A49A24A</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>49B3F0AD-47BB-8954-A582-71A184184D85</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

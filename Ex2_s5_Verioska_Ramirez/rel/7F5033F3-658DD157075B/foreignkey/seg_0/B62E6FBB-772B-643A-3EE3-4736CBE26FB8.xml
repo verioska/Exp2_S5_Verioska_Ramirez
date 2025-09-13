@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B62E6FBB-772B-643A-3EE3-4736CBE26FB8" containerWithKeyObject="9CB55AB5-1153-7683-F192-19AF7BB01EA1" localFKIndex="8DC61B43-7619-6762-B8E8-B6F1D399C6C7" name="ATENCION_PAGO_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>14116F48-7FD3-729F-CABE-2C4D6F0A4CC6</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<referredTableLongName>PAGO</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>79271296-CB16-2FA8-9676-0985160E5F26</referredTableID>
+<keyObject>7658F2A7-CC50-9F3A-DABA-7EB45C9E3133</keyObject>
+<referredKeyID>7658F2A7-CC50-9F3A-DABA-7EB45C9E3133</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>PAGO_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

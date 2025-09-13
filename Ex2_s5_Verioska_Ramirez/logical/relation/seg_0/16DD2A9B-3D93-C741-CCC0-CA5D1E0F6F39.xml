@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DERIVACION MEDICO FK" directorySegmentName="seg_0" id="16DD2A9B-3D93-C741-CCC0-CA5D1E0F6F39">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:08:30 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>49B3F0AD-47BB-8954-A582-71A184184D85</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>77ACF565-4F0B-1AB3-0641-2685D857BD4D</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

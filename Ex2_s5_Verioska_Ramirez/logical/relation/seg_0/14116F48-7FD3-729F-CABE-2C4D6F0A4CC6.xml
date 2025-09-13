@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ATENCION PAGO FK" directorySegmentName="seg_0" id="14116F48-7FD3-729F-CABE-2C4D6F0A4CC6">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-12 23:56:53 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>310D117D-C2FC-2702-FC26-D229086E606F</sourceEntity>
+<targetCardinalityString>1</targetCardinalityString>
+<targetEntity>292192CC-0EB5-66E2-C094-03883D270562</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

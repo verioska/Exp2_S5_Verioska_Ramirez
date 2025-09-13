@@ -1,0 +1,109 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="29D6CA87-25A1-C9FE-7640-2FCCDC76653D" name="EXAMEN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-10 20:08:43 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="codigo" id="865728CF-B8BC-186C-1E3D-C91BE97FB289">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:59:22 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre" id="DC4A5A27-839E-9E95-EE62-858D37AD4E7F">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:59:34 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tipo muestra" id="18A9DE81-AE82-BD28-6359-448EDA4AABE8">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:59:50 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="condiciones" id="2400FF40-1D10-893C-2900-CF3240466381">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:00:49 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="EE113DB3-4A55-549D-8D19-7E401ED1C8DD" name="EXAMEN_codigo_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:59:32 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="false"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>865728CF-B8BC-186C-1E3D-C91BE97FB289</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="9CE56CED-D166-3EB2-D21F-F38C904BBE1F" name="EXAMEN_codigo_nombre_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:01:44 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="false"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>865728CF-B8BC-186C-1E3D-C91BE97FB289</attributeRef>
+<attributeRef>DC4A5A27-839E-9E95-EE62-858D37AD4E7F</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="EAB7D201-7C92-5906-AFAA-4215311A2EA3" name="EXAMEN_codigo_UNv1">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:12:20 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<usedAttributes>
+<attributeRef>865728CF-B8BC-186C-1E3D-C91BE97FB289</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

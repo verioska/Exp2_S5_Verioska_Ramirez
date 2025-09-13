@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="ATENCION TIPO ATENCION FK" directorySegmentName="seg_0" id="C8506D0E-E38F-A7F1-D006-7399C2365F6C">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:13:42 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>14F9831B-255D-F74F-DA1C-33C4D8A9F20F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>292192CC-0EB5-66E2-C094-03883D270562</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

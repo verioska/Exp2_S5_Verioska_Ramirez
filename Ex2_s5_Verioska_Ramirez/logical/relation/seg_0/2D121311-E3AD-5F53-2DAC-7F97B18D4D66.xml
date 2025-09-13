@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="DETALLE EXAMEN FK" directorySegmentName="seg_0" id="2D121311-E3AD-5F53-2DAC-7F97B18D4D66">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:03:57 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>29D6CA87-25A1-C9FE-7640-2FCCDC76653D</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>56BDB1F8-9E7E-52FB-7827-9B2E572F4272</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

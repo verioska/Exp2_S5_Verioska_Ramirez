@@ -1,0 +1,137 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="BF9FB266-2A1D-5BE2-B04A-867E088F93CF" name="DETALLE">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>56BDB1F8-9E7E-52FB-7827-9B2E572F4272</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<ordsAlias>solicitud_detalle</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ID_SOLICITUD_1" id="BBC5943B-31C0-9F0A-5518-C7A24DB91FD7">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="ID_DETALLE" id="A091324D-A333-4DB8-DBE7-069E648E0D28">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C5C5AD03-A748-E4AF-2C1B-AB8E0E3D3EC2" referredColumn="B8B5E96A-5D91-248A-34FB-57B7DE982300"/>
+</associations>
+</Column>
+<Column name="EXAMEN_ID" id="E71A7E85-09A0-A7C2-E1DB-A598D7A131F1">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F5874CFA-3C7E-E269-9BD9-6BF525CB9B4F" referredColumn="D39F7CFE-E128-27BC-2FC4-D8B615591819"/>
+</associations>
+</Column>
+<Column name="id_solicitud" id="BA987D6A-D0FB-556A-886F-867D68E5557F">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>5E04ABC5-8E8E-78AB-BDB8-5500668505F2</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="codigo" id="D86193B4-D894-0687-6860-AA2EA7F1884E">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:10:44 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F5874CFA-3C7E-E269-9BD9-6BF525CB9B4F" referredColumn="1CE1FE9A-4291-DC47-51DE-0A8FB7589AF7"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="AAA75A44-1E62-1E4F-F10A-AB03E8DD0E68" name="DETALLE_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="BBC5943B-31C0-9F0A-5518-C7A24DB91FD7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F0632882-A722-7B54-B37B-E92B60344272" name="id_solicitud_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>9665A814-1499-22C7-F768-FC85ADBFBD16</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BA987D6A-D0FB-556A-886F-867D68E5557F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="143F59B7-B97F-8FE1-6CBE-CFD681F8D815" name="DETALLE_id">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:19:12 UTC</createdTime>
+<generatorID>BADC87A8-3C9D-2970-072E-5A6F8AEE9FFB</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BA987D6A-D0FB-556A-886F-867D68E5557F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="3BC46CDD-3563-4D4B-60F9-38B3170C0AFF" name="DETALLE_SOLICITUD_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>A287230B-0C16-01D2-FA21-6C1D725B321D</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="A091324D-A333-4DB8-DBE7-069E648E0D28"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C04C390C-1B15-E248-1465-F595561A16C1" name="DETALLE_EXAMEN_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>2D121311-E3AD-5F53-2DAC-7F97B18D4D66</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E71A7E85-09A0-A7C2-E1DB-A598D7A131F1"/>
+<colUsage columnID="D86193B4-D894-0687-6860-AA2EA7F1884E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

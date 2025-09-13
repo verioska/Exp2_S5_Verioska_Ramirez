@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="Ex2_s5_Verioska_Ramirez" id="D04F7391-F9C5-3988-1163-8120A7E8CBCD" version="3.5">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-10 19:52:53 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>D04F7391-F9C5-3988-1163-8120A7E8CBCD</designId>
+</OSDM_Design>

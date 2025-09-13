@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PACIENTE COMUNA FK" directorySegmentName="seg_0" id="46DCF8B5-2740-5495-6DEF-DFA422EF4AC6">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:14:57 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>865B838C-241F-615C-B41A-78FA6A3587A0</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>073B5B74-6924-AFB2-E9C4-F44C13ED5267</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

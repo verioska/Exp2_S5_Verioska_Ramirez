@@ -1,0 +1,245 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9CB55AB5-1153-7683-F192-19AF7BB01EA1" name="ATENCION">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>292192CC-0EB5-66E2-C094-03883D270562</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="ATENCION_ID" id="9AA734BB-935A-CA69-15B8-103264E44BC2">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="TIPO_ATENCION_ID" id="829D7DF1-D628-64F0-38DE-034466D252D0">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="259283B4-2F13-FC09-ACEA-24CDA1828B67" referredColumn="F6467718-12B9-FF3D-DBED-5BB57205080F"/>
+</associations>
+</Column>
+<Column name="PACIENTE_PACIENTE_ID" id="3AB96FCA-D5E1-3E1E-4CEE-F86D4E3B9786">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="26D4D3E6-95C2-DD39-85B1-CD5863729443" referredColumn="ABB9B8D2-F002-F72E-5A2B-33CE552A9185"/>
+</associations>
+</Column>
+<Column name="CITA_CITA_ID" id="26AC6695-9B8A-6E84-6D9D-B2E49627D3F1">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="7E8FCBBD-6C7A-EEE1-3A61-B73C2E9379FF" referredColumn="937B3878-DC8F-F706-4974-5F1BF9DCFA23"/>
+</associations>
+</Column>
+<Column name="PAGO_PAGO_ID" id="427A4AD2-6E66-A2DC-D963-7D51BCD08BA7">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="B62E6FBB-772B-643A-3EE3-4736CBE26FB8" referredColumn="E62B6D78-CA9C-F783-356C-933873C6247B"/>
+</associations>
+</Column>
+<Column name="MEDICO_MEDICO_ID" id="06AED5AD-A9CE-F3D0-5499-03D0421B1BC5">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="893D7B2E-D191-46F9-F574-2122C302F22F" referredColumn="3DEBA45B-76BE-C28E-0B12-EB829C16C432"/>
+</associations>
+</Column>
+<Column name="id_atencion" id="9356FB2B-EE99-47CE-1D0C-3077C730A7DD">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>2A58FE07-C308-22BC-85D6-24CB3B216E4D</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_hora" id="700F642A-959A-794B-9C65-73855896BD40">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>268EF827-2600-8AC7-E027-126E1F4E3A1F</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>2167E5DF-2256-5A02-1D83-1CE9D4001C97</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="diagnostico" id="8AE01BF6-BCC6-1FB3-B0A5-054D08869AE2">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>EEB915E2-E953-816C-36F2-F34AE10B8267</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ESPECIALIDAD_id" id="4D2F6F60-D24C-B7A6-419D-5E0B04C2BAE5">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:34:12 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="47E15B79-E794-8E34-6D9E-999B32D643DF" referredColumn="A76B43EA-08D9-E478-2351-B3E72F640267"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="B38596E2-7F8F-4038-CCFD-0787FECB2FE9" name="ATENCION_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="9AA734BB-935A-CA69-15B8-103264E44BC2"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0244C1C7-8DA7-F87E-6AF3-63F3734AD333" name="ATENCION_id_atencion_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>4D313436-A371-3B87-4415-4EFE86E0A13F</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="9356FB2B-EE99-47CE-1D0C-3077C730A7DD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="214415FB-AFCB-B659-E229-89620EDC589D" name="ATENCION__IDX">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>14116F48-7FD3-729F-CABE-2C4D6F0A4CC6</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="427A4AD2-6E66-A2DC-D963-7D51BCD08BA7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="921C18AD-F331-EBFB-8FFA-03D5A92DF69B" name="ATENCION_ESPECIALIDAD_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>26254FCF-CB14-B927-A489-C78F8CEE9B3F</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4D2F6F60-D24C-B7A6-419D-5E0B04C2BAE5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CD8B79A0-EE60-CC69-E898-A412228F0FA2" name="ATENCION_TIPO_ATENCION_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>C8506D0E-E38F-A7F1-D006-7399C2365F6C</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="829D7DF1-D628-64F0-38DE-034466D252D0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8AF0F857-2AEC-5E81-31E7-300B9FFBF9A5" name="ATENCION_PACIENTE_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>5047B0E7-9B43-9738-4A1F-400A473A3C13</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="3AB96FCA-D5E1-3E1E-4CEE-F86D4E3B9786"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="CE7B92C2-FF21-7F21-BCDF-5BAE5E4D77C9" name="ATENCION_CITA_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>0741C22E-5F08-BCDC-7E4F-804997ADC5E3</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="26AC6695-9B8A-6E84-6D9D-B2E49627D3F1"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8DC61B43-7619-6762-B8E8-B6F1D399C6C7" name="ATENCION_PAGO_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>14116F48-7FD3-729F-CABE-2C4D6F0A4CC6</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="427A4AD2-6E66-A2DC-D963-7D51BCD08BA7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="68B35216-0BD4-6719-E4CC-1F3279C5B566" name="ATENCION_MEDICO_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>7AA2FF8F-DE2D-C063-7336-53E389CD95F9</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="06AED5AD-A9CE-F3D0-5499-03D0421B1BC5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

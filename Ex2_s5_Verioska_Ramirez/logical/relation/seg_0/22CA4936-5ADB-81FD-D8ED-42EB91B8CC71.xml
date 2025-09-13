@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="COMUNA REGION FK" directorySegmentName="seg_0" id="22CA4936-5ADB-81FD-D8ED-42EB91B8CC71">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:15:43 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>47ED9875-F4D0-A818-4A04-B374A007E1AF</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>865B838C-241F-615C-B41A-78FA6A3587A0</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

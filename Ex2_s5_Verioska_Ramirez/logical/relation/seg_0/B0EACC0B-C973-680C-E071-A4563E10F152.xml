@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="PACIENTE TIPO USUARIO FK" directorySegmentName="seg_0" id="B0EACC0B-C973-680C-E071-A4563E10F152">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:14:29 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>E929D752-1D27-B350-5922-A4B320334D60</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>073B5B74-6924-AFB2-E9C4-F44C13ED5267</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

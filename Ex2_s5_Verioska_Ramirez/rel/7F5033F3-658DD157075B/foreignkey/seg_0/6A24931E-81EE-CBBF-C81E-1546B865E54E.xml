@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="6A24931E-81EE-CBBF-C81E-1546B865E54E" containerWithKeyObject="914D0CD0-E94D-A64C-EE08-4F965A832980" localFKIndex="5DFD21AF-A402-DA67-A36E-3698952CC254" name="PACIENTE_CITA_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>62812FEC-46B8-2270-8582-46E2846A63AE</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<referredTableLongName>CITA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>4C6D38D6-64EB-E3FB-EA79-66D6AFC244DB</referredTableID>
+<keyObject>C1DAFB69-51DC-A3BB-DF0F-A3E30226D120</keyObject>
+<referredKeyID>C1DAFB69-51DC-A3BB-DF0F-A3E30226D120</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>CITA_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

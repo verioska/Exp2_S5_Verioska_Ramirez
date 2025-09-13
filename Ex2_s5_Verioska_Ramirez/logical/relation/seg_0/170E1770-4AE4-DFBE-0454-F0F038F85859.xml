@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="CITA MODALIDAD FK" directorySegmentName="seg_0" id="170E1770-4AE4-DFBE-0454-F0F038F85859">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:19:42 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<engineerTo>
+<item key="7F5033F3-F08C-8121-4F01-658DD157075B" value="true"/>
+</engineerTo>
+<useSurrogateKey>true</useSurrogateKey>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F14B31F2-028B-0C4C-A1AF-6D0CCC44CCB0</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>2BDFEEB2-4A96-4196-A23F-881E998757E5</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

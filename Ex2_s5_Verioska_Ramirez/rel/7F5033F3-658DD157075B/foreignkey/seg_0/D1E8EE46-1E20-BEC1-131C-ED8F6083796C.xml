@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="D1E8EE46-1E20-BEC1-131C-ED8F6083796C" containerWithKeyObject="DACBB750-6CFC-C744-E7D1-BD0F4BEE7C69" localFKIndex="E626BB4F-A5BF-5977-1B96-C67AF8AB62EC" name="MEDICO_UNIDAD_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>34B0C26B-0F85-A1A6-B126-9E2E7A3FE046</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<referredTableLongName>UNIDAD</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>91ABD37D-93E4-0DD6-964C-93718D2AD4ED</referredTableID>
+<keyObject>A4780652-A191-5B49-2E9E-71FB1264FB23</keyObject>
+<referredKeyID>A4780652-A191-5B49-2E9E-71FB1264FB23</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>UNIDAD_ID</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

@@ -1,0 +1,85 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="666A3019-4A81-457C-9CFC-942F0BFF46A2" name="SOLICITUD">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>42B034EB-D477-96EC-E66F-CA363A5FBAEE</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<ordsAlias>solicitud_examen</ordsAlias>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="SOLICITUD_EXAMEN_ID" id="B8B5E96A-5D91-248A-34FB-57B7DE982300">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementColumn>true</autoIncrementColumn>
+<identityColumn>true</identityColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<isSurrogateColumn>true</isSurrogateColumn>
+</Column>
+<Column name="ATENCION_ATENCION_ID" id="12606373-9223-796D-79CC-8AA384847BDA">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="31D4D22D-6323-DB28-5FB8-569C35050EE3" referredColumn="9AA734BB-935A-CA69-15B8-103264E44BC2"/>
+</associations>
+</Column>
+<Column name="id_solicitud" id="61654E75-C330-8352-36A0-C1A6D2830A46">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>8395CBE2-C5A5-DDD9-9F9F-085AEA3D624A</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="ABE21CEB-D3DC-59AF-5F30-B190F43B9FA5" name="SOLICITUD_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<indexColumnUsage>
+<colUsage columnID="B8B5E96A-5D91-248A-34FB-57B7DE982300"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C5EF4841-CE43-48F7-8C55-FA5C0A59C6AF" name="SOLICITUD_id_solicitud_UN">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 03:19:12 UTC</createdTime>
+<generatorID>81724EC9-2432-8F02-13AC-4F77EA66F041</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="61654E75-C330-8352-36A0-C1A6D2830A46"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="B9B187E6-CBFA-8402-678A-107928EE6844" name="SOLICITUD_ATENCION_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>40733F52-73E0-30B5-B860-1841745F4548</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="12606373-9223-796D-79CC-8AA384847BDA"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

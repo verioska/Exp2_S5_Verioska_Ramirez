@@ -1,0 +1,63 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0EE4B55C-7B74-78CB-DE80-E8AECBD5183A" name="MEDICO_SUPERVISOR">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>81A14CD0-CAFF-847D-BB17-BE3C69FD2606</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="MEDICO_MEDICO_ID" id="077C4C77-90A8-DF1C-BD37-A7A1BEAE876B">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="443E8196-7AC6-1774-0819-8144073CF3DE" referredColumn="3DEBA45B-76BE-C28E-0B12-EB829C16C432"/>
+</associations>
+</Column>
+<Column name="id_medico" id="70757BB4-0481-16A7-745F-F7FAC173A157">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>C2CE3D0A-ACC1-C583-79C2-7E87968EE7ED</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>0481A4B7-E6B3-F633-4762-1C02A8669522</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="6FCB4D10-426A-111E-F1F1-5B1F1122F514" name="MEDICO_SUPERVISOR_PK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 01:24:44 UTC</createdTime>
+<generatorID>3088CB5E-4BF1-75CF-D055-A04005CEDFCE</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="70757BB4-0481-16A7-745F-F7FAC173A157"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="A801379C-9727-43DE-DC9B-C22662753DF3" name="MEDICO_SUPERVISOR_MEDICO_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>434342DE-C721-5ABC-0BCC-BCED350F2487</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="077C4C77-90A8-DF1C-BD37-A7A1BEAE876B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

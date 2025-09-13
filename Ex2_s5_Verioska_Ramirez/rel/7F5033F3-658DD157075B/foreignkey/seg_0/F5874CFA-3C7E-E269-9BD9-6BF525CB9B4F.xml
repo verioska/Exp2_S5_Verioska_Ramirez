@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F5874CFA-3C7E-E269-9BD9-6BF525CB9B4F" containerWithKeyObject="BF9FB266-2A1D-5BE2-B04A-867E088F93CF" localFKIndex="C04C390C-1B15-E248-1465-F595561A16C1" name="DETALLE_EXAMEN_FK">
+<createdBy>verioska</createdBy>
+<createdTime>2025-09-13 00:36:40 UTC</createdTime>
+<generatorID>2D121311-E3AD-5F53-2DAC-7F97B18D4D66</generatorID>
+<ownerDesignName>Ex2_s5_Verioska_Ramirez</ownerDesignName>
+<referredTableLongName>EXAMEN</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>3EB8E519-8453-0CA7-CC11-37A853E6F2E1</referredTableID>
+<keyObject>713E524D-7F8D-72B1-7802-A9644561CCF3</keyObject>
+<referredKeyID>713E524D-7F8D-72B1-7802-A9644561CCF3</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>EXAMEN_ID,codigo</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
